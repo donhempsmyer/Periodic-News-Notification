@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Periodic News Notification</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+    <string name="no_saved_articles_yet">No saved articles yet.</string>
+    <string name="article_thumbnail_description">Artical thumbnail image</string>
+</resources>
